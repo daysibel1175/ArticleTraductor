@@ -1,0 +1,6 @@
+{
+  "name": "Article Translator AI",
+  "description": "Un traductor de artículos web multi-agente que utiliza IA para traducir texto y reconstruir visualmente activos editoriales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
